@@ -3,7 +3,7 @@
 chainlit==2.12.0
 groq==1.7.0
 # Brevo email API client (buddy/mailer.py); also a dependency of chainlit and groq.
-httpx==0.28.1
+httpx==0.29.0
 rank-bm25==0.2.2
 python-docx==1.2.0
 SQLAlchemy==2.1.1
